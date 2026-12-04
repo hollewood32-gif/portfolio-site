@@ -79,7 +79,12 @@ export async function resumePdf(r: Resume): Promise<Uint8Array> {
   }
 
   function entry(e: ResumeEntry) {
-    room(40);
+    // Keep each entry on one page: measure its height first, so a job never
+    // leaves a lone bullet at the top of the next page.
+    const leading = 10 * 1.35;
+    const lines =
+      (e.org ? 1 : 0) + e.bullets.reduce((n, b) => n + wrap(b, regular, 10, WIDTH - 12).length, 0);
+    room(15 + lines * leading);
     y -= 15;
     page.drawText(e.title, { x: MARGIN, y, size: 10.5, font: bold, color: INK });
     const datesWidth = regular.widthOfTextAtSize(e.dates, 10);

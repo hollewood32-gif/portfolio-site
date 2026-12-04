@@ -33,19 +33,34 @@ export const resume: Resume = {
     { label: "github.com/hollewood32-gif", url: "https://github.com/hollewood32-gif" },
   ],
   summary:
-    "U.S. Navy veteran and former nuclear equipment technician who now builds and ships web software. " +
-    "I take projects from first commit to production with pull requests, automated tests and staged deploys: " +
-    "the same procedure-driven discipline I learned maintaining reactor systems.",
+    "U.S. Navy veteran with cybersecurity and electrical technician training, seeking an entry-level IT support " +
+    "or help desk role. Hands-on experience monitoring systems, testing equipment, troubleshooting faults and " +
+    "documenting results, plus 4+ years of high-volume customer service. Calm under pressure, detail-oriented " +
+    "and quick to learn new systems.",
   skills: [
-    { label: "Languages", items: "TypeScript, JavaScript, HTML, CSS, SQL" },
-    { label: "Practices", items: "Git, GitHub pull requests, automated testing (Vitest), linting, type-checking" },
     {
-      label: "Cloud and delivery",
-      items: "CI/CD with GitHub Actions, Cloudflare Workers, Cloudflare D1, custom domains and DNS, infrastructure as code",
+      label: "Troubleshooting & diagnostics",
+      items: "systematic fault-finding, system monitoring, performance testing, preventive maintenance, clear documentation of issues",
     },
     {
-      label: "Electrical",
-      items: "Troubleshooting and diagnostics, AC/DC, motors and control systems, preventive maintenance",
+      label: "IT & security",
+      items: "cybersecurity fundamentals; voice, data and video cabling; digital logic and control systems",
+    },
+    {
+      label: "Software & cloud",
+      items: "TypeScript, HTML, CSS, SQL; Git and GitHub pull requests; automated testing; CI/CD with GitHub Actions; Cloudflare Workers, D1 and DNS",
+    },
+    {
+      label: "Customer support",
+      items: "high-volume service, resolving customer issues, POS and cash register systems, online order fulfillment",
+    },
+    {
+      label: "Electrical & hardware",
+      items: "AC/DC circuits, motors, transformers, circuit breakers, wiring and splicing, photovoltaics",
+    },
+    {
+      label: "Safety & procedures",
+      items: "strict compliance with operating and safety procedures, OSHA 10",
     },
   ],
   projects: [
@@ -70,37 +85,48 @@ export const resume: Resume = {
   ],
   experience: [
     {
-      title: "Customer Service Associate",
-      org: "Vons (Fresh Cut, Drive Up & Go, Bakery)",
-      dates: "Jan 2021 – Present",
+      title: "Security Officer",
+      org: "Bosphorus Imports",
+      dates: "Mar 2026 – Dec 2026",
       bullets: [
-        "Communicate with customers and handle transactions accurately while managing high-volume workloads.",
-        "Maintain safety, sanitation and quality standards in food preparation areas.",
-        "Work reliably across several departments as part of the team.",
+        "Verified paperwork for all outgoing orders before shipments left the facility.",
+        "Secured the facility gate and controlled access to the site.",
       ],
     },
     {
-      title: "Nuclear Equipment Technician (E4NMM)",
+      title: "Customer Service Associate",
+      org: "Vons",
+      dates: "Jan 2021 – Jul 2025",
+      bullets: [
+        "Resolved customer questions and problems quickly and courteously in a high-volume store.",
+        "Prepared and handed off online Drive Up & Go orders accurately and on time.",
+        "Operated POS registers and processed transactions accurately.",
+        "Cross-trained in Fresh Cut, Bakery and Drive Up & Go, covering wherever needed.",
+        "Maintained safety, sanitation and quality standards in food preparation areas.",
+      ],
+    },
+    {
+      title: "Nuclear Equipment Technician (E-4)",
       org: "United States Navy",
       dates: "Nov 2018 – Aug 2020",
       bullets: [
-        "Followed nuclear operational and safety procedures to keep personnel and the environment safe.",
-        "Ran surveillance tests to verify equipment performance and compliance.",
-        "Monitored reactor systems to identify inefficiencies, hazards and maintenance needs.",
-        "Troubleshot problems and documented system conditions accurately.",
+        "Monitored complex reactor systems to spot faults, inefficiencies, hazards and maintenance needs.",
+        "Ran surveillance tests to verify equipment performance and compliance with standards.",
+        "Troubleshot equipment problems and documented system conditions accurately for the team.",
+        "Followed strict operational and safety procedures in a zero-error environment.",
       ],
     },
   ],
   education: [
-    { title: "Cyber Security Specialist", org: "", dates: "2023", bullets: [] },
+    { title: "Cyber Security Specialist Program", org: "", dates: "Completed 2023", bullets: [] },
     {
-      title: "Electrical Technician",
+      title: "Electrical Technician Program",
       org: "Intercoast College",
-      dates: "2022",
+      dates: "Completed 2022",
       bullets: [
-        "Coursework: electrical construction, digital logic and motor control, electronics theory and control systems.",
+        "Coursework: Electronics Theory & Control Systems, Digital Logic & Motor Control, Basic Electrical Construction.",
       ],
     },
   ],
-  certifications: ["OSHA 10", "CPR", "Forklift certified", "Electrical Trainee (ET) card (pending)"],
+  certifications: ["OSHA 10", "CPR", "Forklift Certified (Oct 2025)", "Electrical Trainee (ET) Card (pending)"],
 };
